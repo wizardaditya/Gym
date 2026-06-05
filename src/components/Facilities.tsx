@@ -21,7 +21,7 @@ export default function Facilities() {
       <div className="absolute top-0 left-0 right-0 divider-glow" />
 
       <div className="absolute inset-0">
-        <img src="https://images.pexels.com/photos/1956370/pexels-photo-1956370.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="Gym background" className="w-full h-full object-cover opacity-[0.08]" loading="lazy" />
+        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=1920&auto=format&fit=crop" alt="Gym background" className="w-full h-full object-cover opacity-[0.08]" loading="lazy" />
         <div className="absolute inset-0 bg-dark-950/90" />
       </div>
 

@@ -1,4 +1,3 @@
-import LoadingScreen from './components/LoadingScreen';
 import ScrollProgress from './components/ScrollProgress';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -17,7 +16,6 @@ import FloatingCTA from './components/FloatingCTA';
 export default function App() {
   return (
     <div className="noise-overlay">
-      <LoadingScreen />
       <ScrollProgress />
       <Navbar />
       <main>

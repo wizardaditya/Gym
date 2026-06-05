@@ -6,7 +6,6 @@ const quickLinks = [
   { label: 'Programs', id: 'programs' },
   { label: 'Trainers', id: 'trainers' },
   { label: 'Pricing', id: 'pricing' },
-  { label: 'Schedule', id: 'schedule' },
   { label: 'Contact', id: 'contact' },
 ];
 

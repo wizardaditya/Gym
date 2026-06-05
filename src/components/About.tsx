@@ -96,7 +96,7 @@ export default function About() {
           >
             <div className="relative rounded-2xl overflow-hidden">
               <img
-                src="https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg?auto=compress&cs=tinysrgb&w=800"
+                src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&auto=format&fit=crop"
                 alt="Olympic Gym interior"
                 className="w-full aspect-[4/5] object-cover rounded-2xl"
                 loading="lazy"
