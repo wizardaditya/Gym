@@ -7,6 +7,13 @@ export function useInView(threshold = 0.1) {
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
+
+    // iOS Safari fallback: if IntersectionObserver not supported, show everything
+    if (!('IntersectionObserver' in window)) {
+      setIsInView(true);
+      return;
+    }
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -14,7 +21,7 @@ export function useInView(threshold = 0.1) {
           observer.unobserve(el);
         }
       },
-      { threshold }
+      { threshold: Math.min(threshold, 0.05) } // lower threshold for small iOS screens
     );
     observer.observe(el);
     return () => observer.disconnect();
@@ -32,6 +39,13 @@ export function useCountUp(end: number, duration = 2000, startOnView = true) {
     if (!startOnView) return;
     const el = ref.current;
     if (!el) return;
+
+    // iOS Safari fallback
+    if (!('IntersectionObserver' in window)) {
+      setStarted(true);
+      return;
+    }
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {

@@ -7,12 +7,16 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
   }
 
   html {
     scroll-behavior: smooth;
     scrollbar-width: thin;
     scrollbar-color: rgba(0,229,255,0.4) rgba(13,13,26,0.8);
+    /* iOS Safari fix: prevent font size bump on rotation */
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
   }
 
   body {
@@ -20,6 +24,14 @@
     color: #ffffff;
     font-family: 'Inter', sans-serif;
     overflow-x: hidden;
+    /* iOS Safari: prevent rubber-band scroll on body */
+    overscroll-behavior: none;
+  }
+
+  /* iOS Safari: 100vh fix using dvh with fallback */
+  .min-h-screen-safe {
+    min-height: 100vh;
+    min-height: 100dvh;
   }
 
   ::-webkit-scrollbar {
@@ -39,29 +51,62 @@
     background: rgba(0,229,255,0.25);
     color: #fff;
   }
+
+  /* iOS Safari: fix for images inside flex/grid not sizing correctly */
+  img {
+    max-width: 100%;
+    display: block;
+  }
+
+  /* iOS Safari: fix button tap styling */
+  button {
+    -webkit-appearance: none;
+    appearance: none;
+    cursor: pointer;
+  }
 }
 
 @layer components {
   .glass {
     background: rgba(255,255,255,0.04);
-    backdrop-filter: blur(20px);
+    /* Safari requires -webkit- prefix */
     -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
     border: 1px solid rgba(255,255,255,0.08);
+  }
+
+  /* Fallback for browsers that don't support backdrop-filter */
+  @supports not (backdrop-filter: blur(1px)) {
+    .glass {
+      background: rgba(13,13,26,0.85);
+    }
   }
 
   .glass-strong {
     background: rgba(255,255,255,0.07);
-    backdrop-filter: blur(30px);
     -webkit-backdrop-filter: blur(30px);
+    backdrop-filter: blur(30px);
     border: 1px solid rgba(255,255,255,0.12);
+  }
+
+  @supports not (backdrop-filter: blur(1px)) {
+    .glass-strong {
+      background: rgba(13,13,26,0.92);
+    }
   }
 
   .glass-card {
     background: linear-gradient(135deg, rgba(0,229,255,0.04) 0%, rgba(124,58,237,0.03) 100%);
-    backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
     border: 1px solid rgba(255,255,255,0.08);
     transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  @supports not (backdrop-filter: blur(1px)) {
+    .glass-card {
+      background: rgba(22,22,58,0.9);
+    }
   }
 
   .glass-card:hover {
@@ -76,6 +121,8 @@
     background: linear-gradient(135deg, #00e5ff 0%, #7c3aed 100%);
     color: #0d0d1a;
     transition: all 0.3s ease;
+    /* iOS: prevent double-tap zoom */
+    touch-action: manipulation;
   }
 
   .btn-primary::before {
@@ -107,6 +154,7 @@
     border: 1px solid rgba(0,229,255,0.4);
     color: #00e5ff;
     transition: all 0.3s ease;
+    touch-action: manipulation;
   }
 
   .btn-outline:hover {
@@ -125,10 +173,13 @@
   }
 
   .gradient-text {
+    /* Safari fix: needs both webkit and standard */
     background: linear-gradient(135deg, #00e5ff, #7c3aed, #38bdf8);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
+    /* Fallback for very old Safari */
+    color: #00e5ff;
   }
 
   .divider-glow {
@@ -149,5 +200,8 @@
     background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
     pointer-events: none;
     z-index: 1;
+    /* iOS: prevent this overlay from blocking touches */
+    -webkit-user-select: none;
+    user-select: none;
   }
 }
