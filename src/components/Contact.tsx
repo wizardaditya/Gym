@@ -16,9 +16,9 @@ export default function Contact() {
   };
 
   const contactInfo = [
-    { icon: MapPin, label: 'Address', value: 'Dutt Residency, Near Railway Stadium, 2nd Bridge Road, Civil Lines, Jabalpur, MP', href: 'https://maps.google.com/?q=Dutt+Residency+Civil+Lines+Jabalpur' },
+    { icon: MapPin, label: 'Address', value: 'Trimurti Nagar, Rajiv Gandhi Ward, Jabalpur, MP', href: 'https://maps.google.com/?q=Trimurti+Nagar+Rajiv+Gandhi+Ward+Jabalpur' },
     { icon: Phone, label: 'Phone', value: '+91 76140 12345', href: 'tel:+917614012345' },
-    { icon: Mail, label: 'Email', value: 'info@olympicgymjabalpur.com', href: 'mailto:info@olympicgymjabalpur.com' },
+    { icon: Mail, label: 'Email', value: 'info@a5xgym.com', href: 'mailto:info@a5xgym.com' },
     { icon: Clock, label: 'Hours', value: 'Mon-Sat: 5:30 AM - 10:00 PM | Sun: 7:00 AM - 12:00 PM', href: '' },
   ];
 
@@ -64,7 +64,7 @@ export default function Contact() {
 
               <div className="flex gap-3">
                 <a
-                  href="https://wa.me/917614012345?text=Hi%2C%20I%27m%20interested%20in%20joining%20Olympic%20Gym"
+                  href="https://wa.me/917614012345?text=Hi%2C%20I%27m%20interested%20in%20joining%20A5x%20Gym"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex-1 flex items-center justify-center gap-2 py-3 rounded-xl bg-green-600 hover:bg-green-500 text-white font-heading text-sm tracking-wider uppercase transition-all hover:-translate-y-0.5"
@@ -81,8 +81,8 @@ export default function Contact() {
 
               <div className="mt-8 rounded-xl overflow-hidden border border-white/5">
                 <iframe
-                  title="Olympic Gym Location"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3666.6!2d79.96!3d23.18!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sCivil+Lines+Jabalpur!5e0!3m2!1sen!2sin!4v1"
+                  title="A5x Gym Location"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3666.6!2d79.96!3d23.18!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sTrimurti+Nagar+Jabalpur!5e0!3m2!1sen!2sin!4v1"
                   className="w-full h-48 border-0 grayscale contrast-125 opacity-70"
                   loading="lazy"
                   allowFullScreen

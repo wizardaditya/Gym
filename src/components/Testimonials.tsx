@@ -8,7 +8,7 @@ const testimonials = [
     name: 'Rahul Verma',
     role: 'Lost 22kg in 6 months',
     rating: 5,
-    text: "I walked into Olympic Gym at 98kg feeling hopeless. Arjun sir's strength program and the nutrition plan changed everything. I'm now 76kg and lifting weights I never imagined. This place doesn't just change your body — it changes your mindset.",
+    text: "I walked into A5x Gym at 98kg feeling hopeless. Arjun sir's strength program and the nutrition plan changed everything. I'm now 76kg and lifting weights I never imagined. This place doesn't just change your body — it changes your mindset.",
     image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&auto=format&fit=crop',
   },
   {
@@ -22,14 +22,14 @@ const testimonials = [
     name: 'Aditya Khanna',
     role: 'CrossFit athlete, 2-year member',
     rating: 5,
-    text: "The CrossFit box at Olympic Gym is on another level. Raghav pushes us through WODs that humble everyone — beginners to advanced. The community here actually shows up for each other. Best decision I made was walking through those doors.",
+    text: "The CrossFit box at A5x Gym is on another level. Raghav pushes us through WODs that humble everyone — beginners to advanced. The community here actually shows up for each other. Best decision I made was walking through those doors.",
     image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&auto=format&fit=crop',
   },
   {
     name: 'Meera Agarwal',
     role: 'Lost 15kg, reversed prediabetes',
     rating: 5,
-    text: "My doctor warned me about prediabetes. Neha ma'am's fat loss program and diet plan brought my sugar levels back to normal in 5 months. The personal attention and weekly check-ins kept me accountable. Olympic Gym literally saved my health.",
+    text: "My doctor warned me about prediabetes. Neha ma'am's fat loss program and diet plan brought my sugar levels back to normal in 5 months. The personal attention and weekly check-ins kept me accountable. A5x Gym literally saved my health.",
     image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&auto=format&fit=crop',
   },
   {

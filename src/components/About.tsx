@@ -57,9 +57,9 @@ export default function About() {
               <span className="gradient-text">A Movement.</span>
             </h2>
             <p className="text-gray-400 text-lg leading-relaxed mb-6">
-              Olympic Gym is Jabalpur's premier fitness destination, equipped with
+              A5x Gym is Jabalpur's premier fitness destination, equipped with
               state-of-the-art imported machinery from Technogym and Hammer Strength.
-              Our facility in Civil Lines is designed for those who refuse to settle for
+              Our facility in Trimurti Nagar is designed for those who refuse to settle for
               average — from Olympic lifting platforms to dedicated cardio arenas.
             </p>
             <p className="text-gray-400 text-lg leading-relaxed mb-8">
@@ -97,7 +97,7 @@ export default function About() {
             <div className="relative rounded-2xl overflow-hidden">
               <img
                 src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&auto=format&fit=crop"
-                alt="Olympic Gym interior"
+                alt="A5x Gym interior"
                 className="w-full aspect-[4/5] object-cover rounded-2xl"
                 loading="lazy"
               />

@@ -30,7 +30,7 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-2 mb-5">
               <Dumbbell className="w-6 h-6 text-neon-orange" />
-              <span className="font-heading text-xl font-bold tracking-wider uppercase">Olympic <span className="gradient-text">Gym</span></span>
+              <span className="font-heading text-xl font-bold tracking-wider uppercase">A5x <span className="gradient-text">Gym</span></span>
             </div>
             <p className="text-sm text-gray-500 leading-relaxed mb-6">Jabalpur's premier fitness destination. Forging champions since 2014.</p>
             <div className="flex gap-3">
@@ -75,7 +75,7 @@ export default function Footer() {
         <div className="divider-glow mb-8" />
 
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-gray-600">&copy; {new Date().getFullYear()} Olympic Gym, Civil Lines, Jabalpur. All rights reserved.</p>
+          <p className="text-xs text-gray-600">&copy; {new Date().getFullYear()} A5x Gym, Trimurti Nagar, Jabalpur. All rights reserved.</p>
           <button onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="group flex items-center gap-2 text-xs text-gray-500 hover:text-neon-orange transition-colors">
             Back to Top <ArrowUp className="w-3 h-3 group-hover:-translate-y-0.5 transition-transform" />
           </button>

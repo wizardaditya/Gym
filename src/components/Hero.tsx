@@ -52,7 +52,7 @@ export default function Hero() {
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8 border border-accent-500/20">
             <span className="w-2 h-2 bg-neon-orange rounded-full animate-pulse" />
             <span className="text-sm font-medium tracking-wider uppercase text-accent-400">
-              Civil Lines, Jabalpur
+              Trimurti Nagar, Jabalpur
             </span>
           </div>
         </motion.div>

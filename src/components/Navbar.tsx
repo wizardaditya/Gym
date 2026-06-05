@@ -42,7 +42,7 @@ export default function Navbar() {
           <button onClick={() => handleNav('hero')} className="flex items-center gap-2 group">
             <Dumbbell className="w-7 h-7 text-neon-orange group-hover:rotate-12 transition-transform duration-300" />
             <span className="font-heading text-xl md:text-2xl font-bold tracking-wider uppercase">
-              Olympic <span className="gradient-text">Gym</span>
+              A5x <span className="gradient-text">Gym</span>
             </span>
           </button>
 

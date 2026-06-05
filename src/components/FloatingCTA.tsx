@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 export default function FloatingCTA() {
   return (
     <motion.a
-      href="https://wa.me/917614012345?text=Hi%2C%20I%27m%20interested%20in%20joining%20Olympic%20Gym"
+      href="https://wa.me/917614012345?text=Hi%2C%20I%27m%20interested%20in%20joining%20A5x%20Gym"
       target="_blank"
       rel="noopener noreferrer"
       initial={{ scale: 0, opacity: 0 }}
